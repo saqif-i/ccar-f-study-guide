@@ -6,6 +6,8 @@ I built these with Claude while preparing for the exam, and passed in August 202
 
 ---
 
+> **Looking for the Associate exam?** There is a separate [CCAO-F study guide](ccao-f/README.md) in this repository.
+
 ## Start here
 
 | | |
